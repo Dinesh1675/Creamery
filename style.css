@@ -1,0 +1,282 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+     position: relative;
+    z-index: 10;
+    color: white;
+}
+
+.bg-video{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.bg-video video{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+.navbar{
+    width: 1200px;
+    height: 75px;
+    margin: 0;
+    padding: 10px;
+   
+}
+
+.icon{
+    width: 200px;
+    float: left;
+    height: 70px;
+}
+
+.logo{
+    color: rgb(114, 89, 43);
+    font-size: 65px;
+    font-family: Arial black;
+    padding-left: 30px;
+    float: left;
+    padding-top: 10px;
+}
+
+.menu{
+    width: 200px;
+    float: right;
+    height: 70px;
+}
+
+ul{
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+ul li{
+    list-style: none;
+    margin-left: 60px;
+    margin-top: 25px;
+    font-size: 25px;
+}
+
+ul li a{
+    text-decoration: none;
+    color: #000000;
+    font-family: Arial;
+    font-weight: bold;
+    transition: 0.4s ease-in-out;
+}
+
+ul li a:hover{
+    color: #33f7f7;
+}
+
+
+
+
+
+
+.content{
+    width: 1200px;
+    height: auto;
+    margin: auto;
+    color: rgb(7, 206, 193);
+    position: relative;
+}
+
+.content .par{
+    padding-left: 20px;
+    padding-bottom: 25px;
+    font-family: Arial ;
+    letter-spacing: 1.2px;
+    line-height: 30px;
+    color: #000;
+}
+
+.par{
+    font-family: Georgia;
+    font-weight: bold;
+}
+
+.content h1{
+    font-family: 'Times New Roman';
+    font-size: 50px;
+    padding-left: 20px;
+    margin-top: 9%;
+    letter-spacing: 2px;
+}
+
+.content .cn{
+    width: 100px;
+    height: 30px;
+    background: rgb(250, 255, 95);
+    border: none;
+    margin-bottom: 10px;
+    margin-left: 20px;
+    font-size: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 4s ease;
+    font-weight: bold;
+}
+
+.content .cn a{
+    text-decoration: none;
+    color: #000;
+    transition: 1s ease-in;
+}
+
+.cn:hover{
+    background-color: burlywood;
+}
+
+.content span{
+    color: black;
+    font-size: 60px;
+}
+
+.body{
+    text-align: center;
+    background-color: lightcyan;
+    border-radius: 20px;
+}
+
+.image img{
+    width: 350px;
+    height: 300px;
+    border-radius: 10px 10px 0 0;
+}
+
+.vannila{
+    background-color: lightcyan;
+    border-radius: 20px;
+    width: 350px;
+    height: 400px;
+    margin-top: 50px;                                                              
+}
+
+.ice{
+    display: flex;
+    gap: 20px;
+    backdrop-filter: blur(6px);
+    height: 100vh;
+    justify-content: space-around;
+    
+}
+
+.Top{
+    width: 100%;
+    background-image: url("./ice.jpg");
+    background-position: center;
+    background-size: cover;
+    height: auto;
+    
+}
+
+.contactus{
+    background-color: lightcyan;
+    border-radius: 20px;
+    width: 600px;
+    height: 500px;
+    margin-top: 50px;                                                              
+}
+        
+.picture img{
+    width: 600px;
+    height: 500px;
+    border-radius: 10px;
+}
+
+.button{
+    width: 80px;
+    height: 30px;
+    background: lightcoral;
+    border: none;
+    margin-bottom: 5px;
+    margin-left: 10px;
+    font-size: 13px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 4s ease;
+}
+
+.button a{
+    text-decoration: none;
+    color: #000;
+    transition: 1s ease-in;
+}
+
+.button:hover{
+    background-color: burlywood;
+}
+
+.Add{
+    width: 80px;
+    height: 30px;
+    background: rgb(102, 248, 243);
+    border: none;
+    margin-bottom: 5px;
+    margin-left: 10px;
+    font-size: 13px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 4s ease;
+}
+
+.Add a{
+    text-decoration: none;
+    color: #000000;
+    transition: 1s ease-in;
+}
+
+.Add:hover{
+    background-color: burlywood;
+}
+
+.cn{
+    width: 80px;
+    height: 30px;
+    background: rgb(102, 248, 243);
+    border: none;
+    margin-bottom: 5px;
+    margin-left: 10px;
+    font-size: 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 4s ease;
+    font-weight: bold;
+}
+
+.cn a{
+    text-decoration: none;
+    color: #000000;
+    transition: 1s ease-in;
+}
+
+.cn:hover{
+    background-color: burlywood;
+}
+
+.ice1{
+    display: flex;
+    gap: 20px;
+    height: auto;
+    justify-content: space-around;
+    
+}
